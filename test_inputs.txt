@@ -1,0 +1,11 @@
+Test Case 1:
+- Inputs: "Pizza", "Blue"
+- Expected: Program should display all information with these inputs
+
+Test Case 2:
+- Inputs: "" (empty), "Red" (when asked for food), then "Pasta"
+- Expected: Program should ask for food again until valid input is provided
+
+Test Case 3:
+- Inputs: "Sushi", "" (empty), then "Green"
+- Expected: Program should ask for color again until valid input is provided
